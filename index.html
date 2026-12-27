@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="10609 Murr Way, Houston, TX 77048. Fully permitted single-story 4 bed, 2 bath, 1,665 sq ft remodel offered at $229,000 by Fidelis Property Solutions LLC.">
+  <meta name="theme-color" content="#0e2433">
+  <title>10609 Murr Way — Houston, TX 77048</title>
+  <meta property="og:title" content="10609 Murr Way — Houston, TX 77048">
+  <meta property="og:description" content="Fully permitted single-story 4-bed / 2-bath remodel, 1,665 sq ft, offered at $229,000 by Fidelis Property Solutions LLC.">
+  <meta property="og:image" content="https://ositopanda1.github.io/10609-murr-way/images/front.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ositopanda1.github.io/10609-murr-way/">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<!-- design-decisions
+Role: a public for-sale-by-owner property showcase a buyer opens from a text message on a phone.
+Stance: the thing a buyer most needs to trust here is that the remodel was permitted and finished, so the permit record is treated as the proof, not a footnote.
+Claims:
+- Hero: this is a finished, permitted 4/2 offered at $229,000 by the owner.
+- Specs: the completed home is 4 bed, 2 full bath, 1,665 sq ft on a 7,200 sq ft fenced lot.
+- Gallery: the rooms match the remodel claims, browsed by room.
+- Before & After: the exterior changed from the earlier house to the permitted remodel.
+- Permits: all 7 City of Houston finals were approved and the project is Final Closed.
+- County note: older county records can lag the completed addition.
+- Payment: a buyer can see an illustrative monthly principal-and-interest figure and an optional 2-1 buydown, clearly not a loan offer.
+- Location: schools and nearby roads stated as facts, without steering.
+Interaction: room tabs swap the gallery; loan type, down payment, rate, and buydown recompute the payment.
+Sting: the permit checklist, seven approved finals, is the last proof before the call, text, and email bar.
+-->
+  <header class="hero">
+    <img class="hero-img" src="images/front.jpg" alt="Front exterior of 10609 Murr Way, a single-story white home with an attached carport">
+    <div class="hero-shade"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">Owner-Seller</p>
+      <h1>10609 Murr Way</h1>
+      <p class="sub">Houston, TX 77048 · South Acres Estates Sec 02</p>
+      <p class="price"><span>Offered at</span> $229,000</p>
+      <p class="hero-line">Fully permitted single-story 4-bed / 2-bath remodel · 1,665 sq ft</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="specs" aria-label="Property specs">
+      <div class="stat"><strong>4</strong><span>Bedrooms</span></div>
+      <div class="stat"><strong>2</strong><span>Full Baths</span></div>
+      <div class="stat"><strong>1,665</strong><span>Sq Ft · single-story, built 1950</span></div>
+      <div class="stat"><strong>7,200</strong><span>Sq Ft Fenced Lot</span></div>
+    </section>
+
+    <section class="block" id="gallery">
+      <p class="kicker">Gallery</p>
+      <h2>Walk the rooms</h2>
+      <div class="tabs" role="tablist" aria-label="Room gallery">
+        <button class="tab is-on" role="tab" aria-selected="true" data-tab="exterior" type="button">Exterior</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="living" type="button">Living &amp; Kitchen</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="primary" type="button">Primary Suite</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="baths" type="button">Baths &amp; Bedrooms</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="yard" type="button">Yard</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="before" type="button">Before &amp; After</button>
+      </div>
+
+      <div class="panel is-on" data-panel="exterior" role="tabpanel">
+        <figure>
+          <img src="images/front.jpg" alt="Clean front exterior of 10609 Murr Way">
+          <figcaption>Front exterior and attached 2-space carport</figcaption>
+        </figure>
+      </div>
+      <div class="panel" data-panel="living" role="tabpanel" hidden>
+        <figure>
+          <img src="images/living.jpg" alt="Living room with wood-look floors, ceiling fan, and front window">
+          <figcaption>Living room</figcaption>
+        </figure>
+        <figure>
+          <img src="images/kitchen.jpg" alt="Kitchen with white cabinets and light countertops">
+          <figcaption>Kitchen</figcaption>
+        </figure>
+      </div>
+      <div class="panel" data-panel="primary" role="tabpanel" hidden>
+        <figure>
+          <img src="images/mbath.jpg" alt="Primary bathroom with walk-in shower and gray vanity">
+          <figcaption>Primary bath</figcaption>
+        </figure>
+        <figure>
+          <img src="images/shower.jpg" alt="Primary walk-in shower with white subway tile and black hex floor">
+          <figcaption>Hex-tile walk-in shower</figcaption>
+        </figure>
+      </div>
+      <div class="panel" data-panel="baths" role="tabpanel" hidden>
+        <figure>
+          <img src="images/hbath.jpg" alt="Hall bathroom with tub, subway tile, and gray vanity">
+          <figcaption>Hall bath</figcaption>
+        </figure>
+        <figure>
+          <img src="images/bed.jpg" alt="Bedroom with wood-look floors, ceiling fan, and window">
+          <figcaption>Bedroom</figcaption>
+        </figure>
+      </div>
+      <div class="panel" data-panel="yard" role="tabpanel" hidden>
+        <figure>
+          <img src="images/yard.jpg" alt="Wide fenced backyard with a mature tree and the rear of the house">
+          <figcaption>Fenced backyard</figcaption>
+        </figure>
+      </div>
+      <div class="panel" data-panel="before" role="tabpanel" hidden>
+        <figure>
+          <img src="images/before-after.jpg" alt="Before and after exterior comparison of 10609 Murr Way">
+          <figcaption>Before and after exterior</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block" id="highlights">
+      <p class="kicker">Highlights</p>
+      <h2>What was finished</h2>
+      <ul class="highlights">
+        <li>Quartz kitchen with stainless appliances and a peninsula</li>
+        <li>Two renovated full baths, with a hex-tile walk-in shower in the primary</li>
+        <li>5-zone independent mini-split HVAC</li>
+        <li>Upgraded electrical panel</li>
+        <li>Attached 2-space carport</li>
+        <li>FEMA Zone X</li>
+        <li>No HOA shown</li>
+      </ul>
+    </section>
+
+    <section class="block permit" id="permits">
+      <p class="kicker">City of Houston</p>
+      <h2>Permit verification</h2>
+      <p class="permit-id">Project #25030723 · Residential Addition, 2021 IRC · <strong>Final Closed</strong></p>
+      <p>All 7 final inspections approved:</p>
+      <ol class="checks">
+        <li><span>Site &amp; Flood</span><time>10/13/2025</time></li>
+        <li><span>Plumbing</span><time>11/12/2025</time></li>
+        <li><span>Electrical</span><time>12/11/2025</time></li>
+        <li><span>Grading &amp; Fill</span><time>12/12/2025</time></li>
+        <li><span>Structural</span><time>12/19/2025</time></li>
+        <li><span>HVAC AC</span><time>01/13/2026</time></li>
+        <li><span>Compliance CC</span><time>01/20/2026</time></li>
+      </ol>
+    </section>
+
+    <section class="block note" id="records">
+      <p class="kicker">County records</p>
+      <h2>If the county listing looks smaller</h2>
+      <p>HCAD public records may still display the pre-addition 3 bed / 1 bath / 1,365 sq ft footprint while the county record update processes. The City of Houston permitted remodel and addition is complete and Final Closed at 4 bed / 2 bath / 1,665 sq ft.</p>
+    </section>
+
+    <section class="block calc" id="payment">
+      <p class="kicker">Payment estimator</p>
+      <h2>Illustrative monthly payment</h2>
+      <p class="fine">Principal and interest only. Taxes, insurance, and mortgage insurance are not included.</p>
+
+      <div class="seg" role="group" aria-label="Loan type">
+        <button type="button" class="seg-btn is-on" data-loan="fha">FHA · 3.5% down</button>
+        <button type="button" class="seg-btn" data-loan="va">VA · 0% down</button>
+        <button type="button" class="seg-btn" data-loan="conv">Conventional</button>
+      </div>
+
+      <label class="field" id="downWrap" hidden>
+        <span>Conventional down payment <b id="downLabel">10%</b></span>
+        <input id="down" type="range" min="5" max="20" step="1" value="10">
+      </label>
+
+      <label class="field">
+        <span>Illustrative interest rate <b id="rateLabel">6.50%</b></span>
+        <input id="rate" type="range" min="3" max="10" step="0.125" value="6.5">
+      </label>
+
+      <label class="toggle">
+        <input id="buydown" type="checkbox">
+        <span>Preview an optional 2-1 buydown</span>
+      </label>
+
+      <div class="result">
+        <p class="result-label" id="payLabel">Estimated principal &amp; interest</p>
+        <p class="result-num" id="pay">$0</p>
+        <p class="result-meta" id="loanMeta"></p>
+      </div>
+
+      <div class="years" id="years" hidden>
+        <div><span>Year 1</span><strong id="y1">$0</strong><em id="y1r"></em></div>
+        <div><span>Year 2</span><strong id="y2">$0</strong><em id="y2r"></em></div>
+        <div><span>Year 3+</span><strong id="y3">$0</strong><em id="y3r"></em></div>
+      </div>
+
+      <p class="disclaimer">Illustrative estimate only — not a loan offer, rate lock, or commitment to lend. Actual payment, APR, taxes, insurance, and financing eligibility depend on lender underwriting and borrower qualification. FHA and VA financing welcome.</p>
+    </section>
+
+    <section class="block" id="location">
+      <p class="kicker">Location &amp; schools</p>
+      <h2>Houston ISD</h2>
+      <ul class="schools">
+        <li>Woodson Elementary</li>
+        <li>Thomas Middle</li>
+        <li>Sterling High</li>
+      </ul>
+      <p>Minutes to I-45, Beltway 8, Medical Center South, and Hobby Airport.</p>
+      <p class="fine">School assignments are set by the district and can change. Confirm with Houston ISD.</p>
+    </section>
+
+    <section class="block contact" id="contact">
+      <p class="kicker">Owner-seller</p>
+      <h2>Fidelis Property Solutions LLC</h2>
+      <p>Ask about permits, a tour, or financing questions for 10609 Murr Way.</p>
+      <div class="contact-links">
+        <a href="tel:+12819544256" target="_blank" rel="noopener noreferrer">Call (281) 954-4256</a>
+        <a href="sms:+12819544256" target="_blank" rel="noopener noreferrer">Text (281) 954-4256</a>
+        <a href="mailto:Fidelispropsolutions@gmail.com" target="_blank" rel="noopener noreferrer">Email Fidelis Property Solutions</a>
+      </div>
+      <p class="fine">Equal Housing Opportunity</p>
+    </section>
+  </main>
+
+  <nav class="bar" aria-label="Contact">
+    <a href="tel:+12819544256" target="_blank" rel="noopener noreferrer">Call</a>
+    <a class="bar-text" href="sms:+12819544256?&amp;body=Hi%2C%20I%27m%20interested%20in%2010609%20Murr%20Way." target="_blank" rel="noopener noreferrer">Text</a>
+    <a href="mailto:Fidelispropsolutions@gmail.com?subject=10609%20Murr%20Way" target="_blank" rel="noopener noreferrer">Email</a>
+  </nav>
+
+  <style>
+    :root {
+      --ink: #12202b;
+      --navy: #0e2433;
+      --navy-2: #16344a;
+      --gold: #e0b15a;
+      --cream: #f6f1e8;
+      --paper: #fffdf9;
+      --line: #e4dccf;
+      --muted: #5d6b75;
+      --safe: env(safe-area-inset-bottom, 0px);
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.5;
+      padding-bottom: calc(84px + var(--safe));
+    }
+    img { max-width: 100%; display: block; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; letter-spacing: -0.02em; margin: 0; }
+    .hero { position: relative; min-height: 62vh; min-height: 62svh; background: var(--navy); color: white; }
+    .hero-img { width: 100%; height: 62vh; height: 62svh; object-fit: cover; object-position: center 60%; }
+    .hero-shade {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(8,20,30,0.05) 8%, rgba(8,20,30,0.55) 42%, rgba(8,20,30,0.92) 100%);
+    }
+    .hero-copy {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 28px 20px 32px;
+    }
+    .eyebrow, .kicker {
+      margin: 0 0 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+    }
+    h1 { font-size: clamp(40px, 12vw, 72px); line-height: 0.95; }
+    .sub { margin: 10px 0 0; color: #f3efe6; }
+    .price { margin: 16px 0 0; font-size: 34px; font-weight: 700; }
+    .price span { display: block; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+    .hero-line { margin: 8px 0 0; color: #f7f3ea; }
+    main { width: min(920px, 100%); margin: 0 auto; }
+    .specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 16px;
+      margin-top: -18px;
+      position: relative;
+    }
+    .stat {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px 14px;
+      box-shadow: 0 8px 24px rgba(14, 36, 51, 0.06);
+    }
+    .stat strong { display: block; font-family: Georgia, serif; font-size: 32px; line-height: 1; color: var(--navy); }
+    .stat span { display: block; margin-top: 6px; color: var(--muted); font-size: 14px; }
+    .block { padding: 28px 18px 8px; }
+    h2 { font-size: 32px; line-height: 1.05; margin-bottom: 14px; }
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 4px 0 12px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab, .seg-btn {
+      flex: 0 0 auto;
+      min-height: 44px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--navy);
+      border-radius: 999px;
+      padding: 10px 14px;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 650;
+    }
+    .tab.is-on, .seg-btn.is-on { background: var(--navy); color: white; border-color: var(--navy); }
+    .panel figure { margin: 0 0 12px; background: var(--paper); border-radius: 18px; overflow: hidden; border: 1px solid var(--line); }
+    .panel img { width: 100%; height: auto; background: #ddd; }
+    figcaption { padding: 10px 14px 12px; color: var(--muted); font-size: 14px; }
+    .highlights, .schools { list-style: none; padding: 0; margin: 0; }
+    .highlights li, .schools li {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 14px 14px 42px;
+      margin: 0 0 8px;
+      position: relative;
+    }
+    .highlights li::before, .schools li::before {
+      content: "";
+      position: absolute;
+      left: 16px; top: 20px;
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .permit {
+      margin: 18px 12px 0;
+      padding: 24px 16px;
+      background: var(--navy);
+      color: #f7f3ea;
+      border-radius: 22px;
+    }
+    .permit h2 { color: white; }
+    .permit-id { margin-top: 0; }
+    .checks { list-style: none; padding: 0; margin: 12px 0 0; counter-reset: step; }
+    .checks li {
+      counter-increment: step;
+      display: grid;
+      grid-template-columns: 28px 1fr auto;
+      gap: 8px;
+      align-items: center;
+      padding: 12px 0;
+      border-top: 1px solid rgba(255,255,255,0.12);
+    }
+    .checks li::before {
+      content: counter(step);
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 13px;
+    }
+    .checks time { color: var(--gold); font-variant-numeric: tabular-nums; }
+    .note p { background: #fff8ea; border-left: 4px solid var(--gold); padding: 14px; border-radius: 0 12px 12px 0; }
+    .seg { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 16px; }
+    .field { display: block; margin: 0 0 16px; }
+    .field span { display: flex; justify-content: space-between; font-weight: 650; margin-bottom: 6px; }
+    input[type="range"] { width: 100%; accent-color: var(--navy); height: 36px; }
+    .toggle { display: flex; gap: 10px; align-items: center; min-height: 44px; font-weight: 650; }
+    .toggle input { width: 22px; height: 22px; accent-color: var(--navy); }
+    .result {
+      margin-top: 12px;
+      background: var(--navy);
+      color: white;
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .result-label { margin: 0; color: var(--gold); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; }
+    .result-num { margin: 4px 0; font-family: Georgia, serif; font-size: 44px; line-height: 1; }
+    .result-meta { margin: 0; color: #e7e1d6; font-size: 14px; }
+    .years { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 10px; }
+    .years div { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; }
+    .years span { color: var(--muted); }
+    .years strong { font-size: 22px; }
+    .years em { grid-column: 1 / -1; font-style: normal; color: var(--muted); font-size: 13px; }
+    .disclaimer, .fine { color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .contact-links { display: grid; gap: 8px; }
+    .contact-links a {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--paper);
+      color: var(--navy);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      font-weight: 700;
+      min-height: 48px;
+    }
+    .bar {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      padding: 10px 12px calc(10px + var(--safe));
+      background: rgba(14, 36, 51, 0.96);
+      backdrop-filter: blur(10px);
+      z-index: 20;
+    }
+    .bar a {
+      min-height: 48px;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 800;
+      color: var(--navy);
+      background: white;
+    }
+    .bar-text { background: var(--gold) !important; }
+    @media (min-width: 760px) {
+      .specs { grid-template-columns: repeat(4, 1fr); }
+      .years { grid-template-columns: repeat(3, 1fr); }
+      .hero, .hero-img { min-height: 640px; height: 640px; }
+      .block { padding-left: 24px; padding-right: 24px; }
+    }
+  </style>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll(".tab");
+      var panels = document.querySelectorAll(".panel");
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          var id = tab.getAttribute("data-tab");
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.classList.toggle("is-on", on);
+            t.setAttribute("aria-selected", on ? "true" : "false");
+          });
+          panels.forEach(function (p) {
+            var on = p.getAttribute("data-panel") === id;
+            p.classList.toggle("is-on", on);
+            p.hidden = !on;
+          });
+        });
+      });
+
+      var price = 229000;
+      var loan = "fha";
+      var down = document.getElementById("down");
+      var rate = document.getElementById("rate");
+      var buydown = document.getElementById("buydown");
+      var downWrap = document.getElementById("downWrap");
+
+      function money(n) {
+        return n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+      }
+      function pmt(principal, annual) {
+        var r = annual / 100 / 12;
+        var n = 360;
+        if (r === 0) return principal / n;
+        return principal * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+      }
+      function downPct() {
+        if (loan === "fha") return 3.5;
+        if (loan === "va") return 0;
+        return Number(down.value);
+      }
+      function render() {
+        var pct = downPct();
+        var annual = Number(rate.value);
+        var loanAmt = price * (1 - pct / 100);
+        document.getElementById("rateLabel").textContent = annual.toFixed(2) + "%";
+        document.getElementById("downLabel").textContent = Number(down.value) + "%";
+        downWrap.hidden = loan !== "conv";
+        var base = pmt(loanAmt, annual);
+        document.getElementById("pay").textContent = money(base);
+        document.getElementById("loanMeta").textContent =
+          money(price) + " price · " + pct + "% down · " + money(loanAmt) + " loan · 30-year fixed · " + annual.toFixed(2) + "% illustrative rate";
+        var years = document.getElementById("years");
+        if (buydown.checked) {
+          years.hidden = false;
+          var y1 = Math.max(0, annual - 2);
+          var y2 = Math.max(0, annual - 1);
+          document.getElementById("y1").textContent = money(pmt(loanAmt, y1));
+          document.getElementById("y2").textContent = money(pmt(loanAmt, y2));
+          document.getElementById("y3").textContent = money(base);
+          document.getElementById("y1r").textContent = y1.toFixed(2) + "% illustrative rate";
+          document.getElementById("y2r").textContent = y2.toFixed(2) + "% illustrative rate";
+          document.getElementById("y3r").textContent = annual.toFixed(2) + "% illustrative rate";
+          document.getElementById("payLabel").textContent = "Note-rate principal & interest (Year 3+)";
+        } else {
+          years.hidden = true;
+          document.getElementById("payLabel").textContent = "Estimated principal & interest";
+        }
+      }
+      document.querySelectorAll(".seg-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          loan = btn.getAttribute("data-loan");
+          document.querySelectorAll(".seg-btn").forEach(function (b) { b.classList.toggle("is-on", b === btn); });
+          render();
+        });
+      });
+      down.addEventListener("input", render);
+      rate.addEventListener("input", render);
+      buydown.addEventListener("change", render);
+      render();
+    })();
+  </script>
+</body>
+</html>
